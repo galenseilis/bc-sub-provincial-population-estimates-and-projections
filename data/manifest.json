@@ -1,0 +1,152 @@
+{
+  "package_id": "86839277-986a-4a29-9f70-fa9b1166f6cb",
+  "package_name": "bc-sub-provincial-population-estimates-and-projections",
+  "package_title": "BC Sub-Provincial Population Estimates and Projections",
+  "package_last_modified": "2026-05-29T20:33:58.806567",
+  "latest_version": 1,
+  "resources": {
+    "children-and-family-development-regions": {
+      "name": "Children and Family Development Regions",
+      "slug": "children-and-family-development-regions",
+      "filename": "children-and-family-development-regions.csv",
+      "url": "https://catalogue.data.gov.bc.ca/dataset/86839277-986a-4a29-9f70-fa9b1166f6cb/resource/9e9679be-8f3d-42c0-b1ca-a4bb471d96f6/download/children-and-family-development-population.csv",
+      "last_modified": "2026-05-19T23:58:42.591783",
+      "sha256": "c2730d7f390939e57167f6f55e2c6f3bb4f02d24357f13274a04821712d2fa70",
+      "size": 533135,
+      "seen_in_version": 1
+    },
+    "college-regions": {
+      "name": "College Regions",
+      "slug": "college-regions",
+      "filename": "college-regions.csv",
+      "url": "https://catalogue.data.gov.bc.ca/dataset/86839277-986a-4a29-9f70-fa9b1166f6cb/resource/02425beb-d1fc-4b93-8e56-cfb5f67c8c29/download/college-region-population.csv",
+      "last_modified": "2026-05-20T00:06:38.261608",
+      "sha256": "35b39cd6c1c738b482817bb5d9d1530f7aae3939b7b5779d3c3ec34a020968ce",
+      "size": 1459765,
+      "seen_in_version": 1
+    },
+    "community-health-service-areas": {
+      "name": "Community Health Service Areas",
+      "slug": "community-health-service-areas",
+      "filename": "community-health-service-areas.csv",
+      "url": "https://catalogue.data.gov.bc.ca/dataset/86839277-986a-4a29-9f70-fa9b1166f6cb/resource/8a4866ba-cf90-4688-aacc-378227eaac2e/download/community-health-service-area-population.csv",
+      "last_modified": "2026-05-20T00:06:56.838528",
+      "sha256": "e8b646343929ef47bfaf4057ed5f8ba1ff2772c23253f55a41be2f9a4d2d1df5",
+      "size": 8561570,
+      "seen_in_version": 1
+    },
+    "development-economic-regions": {
+      "name": "Development (Economic) Regions",
+      "slug": "development-economic-regions",
+      "filename": "development-economic-regions.csv",
+      "url": "https://catalogue.data.gov.bc.ca/dataset/86839277-986a-4a29-9f70-fa9b1166f6cb/resource/6ec0805b-2f6f-4b63-95e8-d3a818469622/download/development-region-population.csv",
+      "last_modified": "2026-05-20T00:07:16.444355",
+      "sha256": "aca6981f24cc39362134fbd1e1550eebe987a9829473292aced7bb07f48b73e9",
+      "size": 668426,
+      "seen_in_version": 1
+    },
+    "health-authorities": {
+      "name": "Health Authorities",
+      "slug": "health-authorities",
+      "filename": "health-authorities.csv",
+      "url": "https://catalogue.data.gov.bc.ca/dataset/86839277-986a-4a29-9f70-fa9b1166f6cb/resource/fb35712b-8419-492a-96af-5c39c588da3c/download/health-authority-population.csv",
+      "last_modified": "2026-05-20T00:07:33.438513",
+      "sha256": "3edabef4f0cf24e66c6e5b6c7534ce939f0eb61045684036c971991d9c6055d4",
+      "size": 610859,
+      "seen_in_version": 1
+    },
+    "health-service-delivery-areas": {
+      "name": "Health Service Delivery Areas",
+      "slug": "health-service-delivery-areas",
+      "filename": "health-service-delivery-areas.csv",
+      "url": "https://catalogue.data.gov.bc.ca/dataset/86839277-986a-4a29-9f70-fa9b1166f6cb/resource/ff17aca9-d049-4407-a5f9-b7ef163d4e28/download/health-service-delivery-area-population.csv",
+      "last_modified": "2026-05-20T00:09:12.016116",
+      "sha256": "6f91aa01b42358a7f38fa62e58121d6303a8f6d173aa5a758d18677a1ff5a27f",
+      "size": 1608819,
+      "seen_in_version": 1
+    },
+    "local-health-areas": {
+      "name": "Local Health Areas",
+      "slug": "local-health-areas",
+      "filename": "local-health-areas.csv",
+      "url": "https://catalogue.data.gov.bc.ca/dataset/86839277-986a-4a29-9f70-fa9b1166f6cb/resource/d4bbb2a0-aff7-403f-b52a-a634d05ee70f/download/local-health-area-population.csv",
+      "last_modified": "2026-05-20T00:07:52.014028",
+      "sha256": "7cb9a6c1bdf056d552b62e74fc75060020bdd4b369aa086984b64af697b7a53e",
+      "size": 6646298,
+      "seen_in_version": 1
+    },
+    "municipalities-census-subdivisions": {
+      "name": "Municipalities (Census Subdivisions)",
+      "slug": "municipalities-census-subdivisions",
+      "filename": "municipalities-census-subdivisions.csv",
+      "url": "https://catalogue.data.gov.bc.ca/dataset/86839277-986a-4a29-9f70-fa9b1166f6cb/resource/0e15d04d-127c-457a-b999-20800c929927/download/municipality-population.csv",
+      "last_modified": "2026-05-20T00:06:19.706359",
+      "sha256": "f845f77ac5f779ed4d6354da1fd3afc6b8c0519c8b54c628ed0554937ac323e0",
+      "size": 9120354,
+      "seen_in_version": 1
+    },
+    "regional-districts-census-divisions": {
+      "name": "Regional Districts (Census Divisions)",
+      "slug": "regional-districts-census-divisions",
+      "filename": "regional-districts-census-divisions.csv",
+      "url": "https://catalogue.data.gov.bc.ca/dataset/86839277-986a-4a29-9f70-fa9b1166f6cb/resource/36610a52-6f90-4ed6-946d-587641a490df/download/regional-district-population.csv",
+      "last_modified": "2026-05-20T00:08:11.220444",
+      "sha256": "177fee280301d12cbab8ea42e6485a1a5cb152b368fab7452e4f5afa3d535fae",
+      "size": 1851056,
+      "seen_in_version": 1
+    },
+    "school-districts": {
+      "name": "School Districts",
+      "slug": "school-districts",
+      "filename": "school-districts.csv",
+      "url": "https://catalogue.data.gov.bc.ca/dataset/86839277-986a-4a29-9f70-fa9b1166f6cb/resource/102e1bff-4962-4537-83f6-2d4d890e05d6/download/school-district-population.csv",
+      "last_modified": "2026-05-20T00:08:31.846169",
+      "sha256": "31b9c9c53e04699f86cb076b6439b8760ae7f0caa5ef60f397ff3face31f6183",
+      "size": 4661531,
+      "seen_in_version": 1
+    },
+    "school-trustee-electoral-areas": {
+      "name": "School Trustee Electoral Areas",
+      "slug": "school-trustee-electoral-areas",
+      "filename": "school-trustee-electoral-areas.csv",
+      "url": "https://catalogue.data.gov.bc.ca/dataset/86839277-986a-4a29-9f70-fa9b1166f6cb/resource/caf02926-4289-468f-9de8-dce709f7c9a8/download/trustee-electoral-area-population.csv",
+      "last_modified": "2026-05-20T00:08:53.467235",
+      "sha256": "fc2bf1aee03c2bbb1b10de773f848b50442d558fb52c57259d69d32d69b21926",
+      "size": 13366250,
+      "seen_in_version": 1
+    }
+  },
+  "versions": [
+    {
+      "version": 1,
+      "timestamp": "2026-09-14T22:13:19.463066533+00:00",
+      "dir": "0001-2026-09-14-a8a78dac",
+      "changed": [
+        "college-regions",
+        "municipalities-census-subdivisions",
+        "school-districts",
+        "regional-districts-census-divisions",
+        "development-economic-regions",
+        "community-health-service-areas",
+        "children-and-family-development-regions",
+        "school-trustee-electoral-areas",
+        "local-health-areas",
+        "health-authorities",
+        "health-service-delivery-areas"
+      ],
+      "sha256_per_resource": {
+        "children-and-family-development-regions": "c2730d7f390939e57167f6f55e2c6f3bb4f02d24357f13274a04821712d2fa70",
+        "college-regions": "35b39cd6c1c738b482817bb5d9d1530f7aae3939b7b5779d3c3ec34a020968ce",
+        "community-health-service-areas": "e8b646343929ef47bfaf4057ed5f8ba1ff2772c23253f55a41be2f9a4d2d1df5",
+        "development-economic-regions": "aca6981f24cc39362134fbd1e1550eebe987a9829473292aced7bb07f48b73e9",
+        "health-authorities": "3edabef4f0cf24e66c6e5b6c7534ce939f0eb61045684036c971991d9c6055d4",
+        "health-service-delivery-areas": "6f91aa01b42358a7f38fa62e58121d6303a8f6d173aa5a758d18677a1ff5a27f",
+        "local-health-areas": "7cb9a6c1bdf056d552b62e74fc75060020bdd4b369aa086984b64af697b7a53e",
+        "municipalities-census-subdivisions": "f845f77ac5f779ed4d6354da1fd3afc6b8c0519c8b54c628ed0554937ac323e0",
+        "regional-districts-census-divisions": "177fee280301d12cbab8ea42e6485a1a5cb152b368fab7452e4f5afa3d535fae",
+        "school-districts": "31b9c9c53e04699f86cb076b6439b8760ae7f0caa5ef60f397ff3face31f6183",
+        "school-trustee-electoral-areas": "fc2bf1aee03c2bbb1b10de773f848b50442d558fb52c57259d69d32d69b21926"
+      }
+    }
+  ]
+}
