@@ -7,6 +7,13 @@ updates:
     groups:
       cargo:
         patterns: ["*"]
+    ignore:
+      # Major releases need code changes, not a lockfile bump:
+      # ureq 3 replaced AgentBuilder, sha2 0.11 changed the digest output type.
+      - dependency-name: "ureq"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "sha2"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: "github-actions"
     directory: "/"
