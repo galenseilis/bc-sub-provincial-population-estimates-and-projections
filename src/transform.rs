@@ -44,12 +44,11 @@ pub struct Rec {
     pub population: i64,
 }
 
-pub fn wide_columns(headers: &StringRecord) -> (usize, BTreeMap<usize, String>) {
+pub fn wide_columns(headers: &StringRecord) -> Result<(usize, BTreeMap<usize, String>)> {
     // Wide age columns are everything after `Total`.
-    let total_index = headers
-        .iter()
-        .position(|h| h == "Total")
-        .expect("wide CSV must have a Total column");
+    let Some(total_index) = headers.iter().position(|h| h == "Total") else {
+        bail!("wide CSV header has no Total column");
+    };
     let mut ages = BTreeMap::new();
     for (i, h) in headers.iter().enumerate().skip(total_index + 1) {
         if h.is_empty() {
@@ -57,7 +56,7 @@ pub fn wide_columns(headers: &StringRecord) -> (usize, BTreeMap<usize, String>) 
         }
         ages.insert(i, h.to_string());
     }
-    (total_index, ages)
+    Ok((total_index, ages))
 }
 
 /// Melt one wide CSV (`src`) into long form and write it to `dst`.
@@ -70,7 +69,8 @@ pub fn melt(src: &Path, dst: &Path) -> Result<u64> {
         .from_reader(file);
     let headers = reader.headers().context("read headers")?.clone();
 
-    let (total_index, ages) = wide_columns(&headers);
+    let (total_index, ages) =
+        wide_columns(&headers).with_context(|| format!("inspect {}", src.display()))?;
     if ages.is_empty() {
         bail!("{}: no age columns found after Total", src.display());
     }
@@ -193,6 +193,35 @@ mod tests {
         assert!(out.contains("\n0,British Columbia,Health Authority,1976,Estimate,F,Total,10\n"));
         assert!(out.contains("\n0,British Columbia,Health Authority,1976,Estimate,F,0,4\n"));
         assert!(out.contains("\n0,British Columbia,Health Authority,1976,Estimate,F,90+,6\n"));
+    }
+
+    #[test]
+    fn missing_total_column_is_an_error_not_a_panic() {
+        let src = tempfile_like("wide-no-total");
+        let dst = tempfile_like("long-no-total");
+        let wide = [
+            "Region,Region.Name,Region.Type,Year,Type,Gender,0,90+",
+            "0,British Columbia,Health Authority,1976,Estimate,F,4,6",
+        ]
+        .join("\n");
+        std::fs::write(&src, wide).unwrap();
+
+        let err = melt(&src, &dst).expect_err("missing Total should be an error");
+        let message = format!("{err:#}");
+        assert!(
+            message.contains("Total column"),
+            "unexpected error: {message}"
+        );
+        assert!(
+            message.contains(&src.display().to_string()),
+            "error should name the source: {message}"
+        );
+    }
+
+    #[test]
+    fn wide_columns_reports_missing_total() {
+        let headers = StringRecord::from(vec!["Region", "0", "90+"]);
+        assert!(wide_columns(&headers).is_err());
     }
 
     #[test]
